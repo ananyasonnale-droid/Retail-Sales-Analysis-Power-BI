@@ -1,4 +1,4 @@
-# Walmart Retail Sales & Profit Analysis
+# Retail Sales & Profit Analysis
 
 ## Project Overview
 An end-to-end Power BI project designed to analyze retail sales, profitability, customer behavior, regional performance, and shipping efficiency from 2011 to 2014.
