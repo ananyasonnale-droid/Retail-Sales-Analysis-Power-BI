@@ -35,7 +35,7 @@ An end-to-end Power BI project designed to analyze retail sales, profitability, 
 
 ## Dashboard Preview
 
-![Walmart Sales Dashboard](Dashboard.png..png)
+![Retail Sales Dashboard](Dashboard.png)
 
 ## Key Business Insights
 - Sales generally increased between 2011 and 2014.
